@@ -2,5 +2,4 @@ Welcome to the PillPal wiki! This wiki serves as a place in the repository to la
 
 ## Quick Links
 
-* [Gantt Chart](https://docs.google.com/spreadsheets/d/1JffOb-lUFhs9R_ottJRT3V0ZFrIssoVZPz7yPTVmcD0/edit?usp=sharing)
 * [Meeting Minutes](https://drive.google.com/drive/folders/1RcP95rZx31VvLcBtnTKiKOIVAc19AQ9n?usp=sharing)
